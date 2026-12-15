@@ -1,0 +1,66 @@
+<!doctype html>
+<!-- Source for ../og.png (1200x630 link preview). Render: see og/README.md -->
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;600;700&family=Geist+Mono:wght@400;500&display=swap">
+<style>
+* { margin: 0; box-sizing: border-box; }
+body { width: 1200px; height: 630px; overflow: hidden; background: #0b0c0e; color: #f2f3f5; font-family: "Geist", sans-serif; position: relative; }
+.grid { position: absolute; inset: 0; background-image: linear-gradient(#ffffff0a 1px, transparent 1px), linear-gradient(90deg, #ffffff0a 1px, transparent 1px); background-size: 60px 60px; }
+.glow { position: absolute; right: -120px; top: 60px; width: 760px; height: 520px; background: radial-gradient(closest-side, #1d3a4a66, transparent); }
+.head { position: absolute; left: 80px; top: 72px; display: flex; align-items: center; gap: 18px; }
+.head img { height: 44px; }
+.head .sep { width: 1px; height: 38px; background: #ffffff33; }
+.head .tag { font-family: "Geist Mono", monospace; font-size: 18px; letter-spacing: .14em; color: #7ee2a8; }
+h1 { position: absolute; left: 80px; top: 168px; font-size: 92px; line-height: 1.02; letter-spacing: -.02em; }
+h1 .l { font-weight: 300; display: block; }
+h1 .b { font-weight: 700; display: block; }
+p.sub { position: absolute; left: 80px; top: 388px; width: 520px; font-size: 27px; line-height: 1.4; color: #c9ced5; }
+.foot { position: absolute; left: 80px; right: 80px; bottom: 56px; display: flex; justify-content: space-between; font-family: "Geist Mono", monospace; }
+.foot .url { font-size: 21px; font-weight: 500; }
+.foot .note { font-size: 16px; letter-spacing: .18em; color: #8a929c; }
+/* mini strawmap: bands x horizons, boxes only */
+.map { position: absolute; left: 660px; top: 150px; width: 460px; }
+.cols { display: grid; grid-template-columns: repeat(4, 1fr); font-family: "Geist Mono", monospace; font-size: 14px; color: #8a929c; letter-spacing: .08em; margin-bottom: 10px; padding-left: 12px; }
+.band { --h: 215; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; padding: 12px; margin-bottom: 10px; border-radius: 10px; background: hsl(var(--h) 30% 13%); }
+.cell { display: flex; flex-direction: column; gap: 7px; }
+.box { height: 16px; border-radius: 4px; border: 1.5px solid hsl(var(--h) 45% 32%); }
+.P1 { background: hsl(var(--h) 58% 52%); border-color: hsl(var(--h) 58% 44%); }
+.P2 { background: hsl(var(--h) 40% 30%); }
+.P3 { background: hsl(var(--h) 25% 19%); }
+.done { background: transparent; }
+.NT { background: transparent; border-style: dashed; }
+</style></head>
+<body>
+<div class="grid"></div><div class="glow"></div>
+<div class="head"><img src="eez-lockup-white.svg" alt=""><div class="sep"></div><div class="tag">STRAWMAP VIEW</div></div>
+<h1><span class="l">RollupX</span><span class="b">Roadmap</span></h1>
+<p class="sub">The RollupX project board as one map, from shipped work to what comes later.</p>
+<div class="map">
+  <div class="cols"><span>SHIPPED</span><span>NOW</span><span>NEXT</span><span>LATER</span></div>
+  <div class="band" style="--h:215">
+    <div class="cell"><i class="box done"></i><i class="box done"></i></div>
+    <div class="cell"><i class="box P1"></i><i class="box P2"></i></div>
+    <div class="cell"><i class="box P2"></i><i class="box P3"></i></div>
+    <div class="cell"><i class="box NT"></i></div>
+  </div>
+  <div class="band" style="--h:268">
+    <div class="cell"><i class="box done"></i></div>
+    <div class="cell"><i class="box P1"></i></div>
+    <div class="cell"><i class="box P2"></i><i class="box P2"></i></div>
+    <div class="cell"><i class="box P3"></i><i class="box NT"></i></div>
+  </div>
+  <div class="band" style="--h:150">
+    <div class="cell"><i class="box done"></i><i class="box done"></i></div>
+    <div class="cell"><i class="box P2"></i></div>
+    <div class="cell"><i class="box P3"></i></div>
+    <div class="cell"><i class="box NT"></i></div>
+  </div>
+  <div class="band" style="--h:32">
+    <div class="cell"><i class="box done"></i></div>
+    <div class="cell"><i class="box P1"></i><i class="box P3"></i></div>
+    <div class="cell"><i class="box P2"></i></div>
+    <div class="cell"><i class="box NT"></i></div>
+  </div>
+</div>
+<div class="foot"><span class="url">roadmap.eez.io</span><span class="note">FROM THE PROJECT BOARD</span></div>
+</body></html>

@@ -116,7 +116,7 @@ svg.arrows path { fill: none; stroke-width: 1.5; opacity: .75; }
   <div class="top">
     <h1>EEZ RollupX Roadmap <span>· strawmap view</span></h1>
     <div class="right">
-      <div class="upd">updated 10 Dec 2026 · from the <a href="https://github.com/orgs/eez-association/projects/1/views/1">project board</a></div>
+      <div class="upd">updated 17 Dec 2026 · from the <a href="https://github.com/orgs/eez-association/projects/1/views/1">project board</a></div>
       <div class="theme" role="group" aria-label="Colour theme"><button type="button" data-set="light">☀ light</button><button type="button" data-set="dark">☾ night</button></div>
     </div>
   </div>
@@ -155,14 +155,15 @@ svg.arrows path { fill: none; stroke-width: 1.5; opacity: .75; }
         <li><b>placement:</b> by status and priority; dashed boxes have no priority, so their column is a proposal</li>
         <li><b>arrows:</b> throughlines between related cards, not hard dependencies</li>
         <li><b>milestones:</b> the six eez-rollupx-pm tracking issues, placed in the row they close out</li>
-        <li><b>NEW:</b> #181, #184, #186, #194, #196 and #197 are open in eez-rollupX but not on the board yet; their placement is a proposal. #200 was fixed and closed without reaching the board</li>
+        <li><b>NEW:</b> #181, #184, #186, #194, #196, #197, #205 and #206 are open in eez-rollupX but not on the board yet; their placement is a proposal. #200 was fixed and closed without reaching the board</li>
+        <li><b>open PRs:</b> <a href="https://github.com/eez-association/eez-rollupX/pull/204">#204</a> multiclient E2E suites for other execution clients · <a href="https://github.com/eez-association/eez-rollupX/pull/190">#190</a> reject full-cap native failures under load · <a href="https://github.com/eez-association/eez-rollupX/pull/203">#203</a> experimental difficulty-aware quotes and ordering</li>
         <li><b>owners:</b> only core#61 has an assignee</li>
       </ul>
     </div>
   </div>
 
   <details class="shipped">
-    <summary>18 shipped cards (#136–149 are sub-issues of #135, plus #151, #158, #191 and #200)</summary>
+    <summary>19 shipped cards (#136–149 are sub-issues of #135, plus #93, #151, #158, #191 and #200)</summary>
     <ul id="shippedList"></ul>
   </details>
 </div>
@@ -194,7 +195,9 @@ const bands = [
       next: [I("85", "nested-call + follower replay", "Qualify remaining nested-call and follower replay support", RX+85, "P2", "", "L"),
              I("17", "constructor cross-chain calls", "Detect constructor cross-chain calls before forwarding deployments", RX+17, "P2", "BUG", "L"),
              I("19", "top-level source revert policy", "Decide inclusion policy for top-level cross-chain source reverts", RX+19, "P2", "", "M"),
-             I("194", "real root update on L1→L2 entries", "Successful L1→L2 entries must carry their real root update, even when predicted to revert · not on the board", RX+194, "NT", "NEW", "")] } },
+             I("194", "real root update on L1→L2 entries", "Successful L1→L2 entries must carry their real root update, even when predicted to revert · not on the board", RX+194, "NT", "NEW", ""),
+             I("205", "retries on slots too late to prepare", "Retained L2 settlement retries L1 slots with insufficient preparation time · seen on mainnet · not on the board", RX+205, "NT", "NEW", ""),
+             I("206", "sync slot proves on stale L1 parent", "PendingSyncSlot replacement races normal L1 propagation when start_after_block=1, proving bundles against a stale L1 parent · not on the board", RX+206, "NT", "NEW", "")] } },
     { label: "ordering & fees", cells: {
       later: [I("12", "FIFO vs fee-based ordering", "Research FIFO versus fee-based cross-chain transaction ordering", RX+12, "P3", "", "?"),
               I("172", "fair batch fees + rebates", "Research fair cross-chain batch fees, user rebates and future-batch subsidies", RX+172, "NT"),
@@ -257,6 +260,7 @@ const links = [
 ];
 
 const shipped = [
+  [93, "Reproduce GPv2 nested-wrapper quote failure on current main"],
   [136, "Bound v2 prover replies independently of witness uploads"],
   [137, "Preserve checked manager lookup and provider failure types"],
   [138, "Reject incomplete mined settlement-log positions"],
